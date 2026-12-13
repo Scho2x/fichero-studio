@@ -1,0 +1,4 @@
+build.log
+test.log
+.DS_Store
+*.app/
