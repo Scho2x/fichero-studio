@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.png" width="128" alt="Icône Fichero Studio"></p>
+<p align="center"><img src="docs/app-icon.png" width="128" alt="Icône Fichero Studio"></p>
 
 # Fichero Studio
 
