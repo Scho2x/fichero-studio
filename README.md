@@ -2,7 +2,7 @@
 
 # Fichero Studio
 
-**v0.3.0** · App Mac native pour imprimer en Bluetooth sur les imprimantes thermiques **Fichero** vendues chez Action : l'**étiqueteuse** (FICHERO_5836) et l'**imprimante A4** (FICHERO_6181).
+**v0.3.1** · App Mac native pour imprimer en Bluetooth sur les imprimantes thermiques **Fichero** vendues chez Action : l'**étiqueteuse** (FICHERO_5836) et l'**imprimante A4** (FICHERO_6181).
 
 L'app officielle Fichero n'existe que pour iPhone et devient illisible sur Mac. Fichero Studio la remplace sur macOS. Elle n'a ni compte, ni cloud, ni publicité, et elle parle directement aux imprimantes en Bluetooth Low Energy.
 
@@ -73,6 +73,7 @@ Voir [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
 ## Versions
 
+- **0.3.1** : nouvelle icône.
 - **0.3.0** : intégration de Thermal Studio (mode A4), étiquettes en série depuis Excel, CSV ou TXT.
 - **0.2.0** : calage de l'étiquette, choix de la police, fenêtre stable.
 - **0.1.0** : première version (étiqueteuse et A4 en Bluetooth).

@@ -1,7 +1,7 @@
 import Foundation
 import CoreBluetooth
 
-let appVersion = "0.3.0"
+let appVersion = "0.3.1"
 
 // MARK: - Modèles d'imprimante
 
